@@ -1,0 +1,6 @@
+﻿Field	Type	Null	Key	Default	Extra
+id_pembayaran	int(11)	NO	PRI	NULL	auto_increment
+id_servis	int(11)	NO	MUL	NULL	
+total_bayar	int(11)	NO		NULL	
+metode_pembayaran	enum('Cash','Transfer','QRIS')	NO		NULL	
+tanggal_bayar	date	YES		NULL	
